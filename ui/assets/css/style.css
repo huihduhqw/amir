@@ -1,0 +1,200 @@
+/* ===========================
+   AML THEME
+=========================== */
+
+.stApp{
+    background:#F4F7FC;
+    color:#0F172A;
+}
+
+/* ===========================
+   Streamlit UI
+=========================== */
+
+header,
+footer,
+[data-testid="collapsedControl"],
+button[kind="header"],
+section[data-testid="stSidebar"],
+section[data-testid="stSidebarNav"]{
+    display:none !important;
+}
+
+/* ===========================
+   Layout
+=========================== */
+
+.block-container{
+
+    max-width:1700px;
+
+    padding-top:25px;
+
+    padding-bottom:40px;
+
+    padding-left:45px;
+
+    padding-right:45px;
+
+}
+
+/* ===========================
+   Typography
+=========================== */
+
+html,
+body{
+
+    font-family:"Vazirmatn","Segoe UI",sans-serif;
+
+    color:#0F172A;
+
+}
+
+h1{
+
+    font-size:34px;
+
+    font-weight:700;
+
+}
+
+h2{
+
+    font-size:28px;
+
+    font-weight:700;
+
+}
+
+h3{
+
+    font-size:22px;
+
+    font-weight:600;
+
+}
+
+p,label,span{
+
+    font-size:16px;
+
+}
+
+/* ===========================
+   Metrics
+=========================== */
+
+div[data-testid="stMetric"]{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:18px;
+
+    border:1px solid #E8ECF3;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.06);
+
+}
+
+div[data-testid="stMetric"]:hover{
+
+    transform:translateY(-3px);
+
+    transition:.25s;
+
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+.stButton>button{
+
+    width:100%;
+
+    height:52px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#2563EB;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:700;
+
+}
+
+.stButton>button:hover{
+
+    background:#1D4ED8;
+
+}
+
+/* ===========================
+   DataFrame
+=========================== */
+
+div[data-testid="stDataFrame"]{
+
+    border-radius:16px;
+
+    overflow:hidden;
+
+    border:1px solid #E5E7EB;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.05);
+
+}
+
+/* ===========================
+   Plotly
+=========================== */
+
+.js-plotly-plot{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:10px;
+
+    border:1px solid #E8ECF3;
+
+    box-shadow:0 6px 20px rgba(0,0,0,.05);
+
+}
+
+/* ===========================
+   Alert
+=========================== */
+
+.stAlert{
+
+    border-radius:16px;
+
+}
+
+/* ===========================
+   Divider
+=========================== */
+
+hr{
+
+    border:none;
+
+    height:1px;
+
+    background:#E5E7EB;
+
+    margin-top:25px;
+
+    margin-bottom:25px;
+
+}
